@@ -39,7 +39,8 @@ LABEL maintainer="CodePlayground Team <team@codeplayground.com>" \
       description="CodePlayground Backend Service - Runtime"
 
 # Install required packages for code execution (minimal set)
-RUN apt-get update && apt-get install -y \
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    ca-certificates \
     curl \
     python3 \
     nodejs \
