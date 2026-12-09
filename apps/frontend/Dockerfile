@@ -52,8 +52,9 @@ COPY --from=builder /app/.next/standalone ./
 COPY --from=builder /app/.next/static ./.next/static
 
 # Entrypoint 스크립트 복사
-COPY docker-entrypoint.sh ./
-RUN chmod +x docker-entrypoint.sh
+COPY docker-entrypoint.sh healthcheck.js ./
+# Windows(CRLF)에서 체크아웃된 경우를 대비해 줄바꿈을 LF로 변환
+RUN sed -i 's/\r$//' docker-entrypoint.sh && chmod +x docker-entrypoint.sh
 
 # 권한 설정
 RUN chown -R nextjs:nodejs /app
