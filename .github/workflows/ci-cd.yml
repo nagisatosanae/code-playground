@@ -13,10 +13,10 @@ on:
 
 env:
   AWS_REGION: us-east-1
-  AWS_ACCOUNT_ID: 851725513597
-  ECR_REGISTRY: 851725513597.dkr.ecr.us-east-1.amazonaws.com
-  BACKEND_IMAGE: 851725513597.dkr.ecr.us-east-1.amazonaws.com/code-playground-backend
-  FRONTEND_IMAGE: 851725513597.dkr.ecr.us-east-1.amazonaws.com/code-playground-frontend
+  AWS_ACCOUNT_ID: 486617855337
+  ECR_REGISTRY: 486617855337.dkr.ecr.us-east-1.amazonaws.com
+  BACKEND_IMAGE: 486617855337.dkr.ecr.us-east-1.amazonaws.com/code-playground-backend
+  FRONTEND_IMAGE: 486617855337.dkr.ecr.us-east-1.amazonaws.com/code-playground-frontend
   ECS_CLUSTER: code-playground-production
 
 jobs:
